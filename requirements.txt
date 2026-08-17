@@ -1,0 +1,8 @@
+pandas
+numpy
+SQLAlchemy
+psycopg[binary]
+psycopg2-binary
+scikit-learn
+matplotlib
+openpyxl
